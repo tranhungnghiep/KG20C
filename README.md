@@ -4,7 +4,7 @@ KG20C is a curated scholarly knowledge graph constructed from the Microsoft Acad
 
 KG20C-QA is a question answering benchmark built on top of KG20C. It provides both natural language questions and structured entity-relation queries on scholarly data. This design enables evaluation of both graph-based models (e.g., knowledge graph embeddings) and text-based models (e.g., large language models) under a unified benchmark setting.
 
-Together, KG20C and KG20C-QA provide reusable, extensible benchmarks for research on link prediction, question answering, and reasoning over scholarly data. For a complete description of the dataset construction, schema, and evaluation baselines, please see our papers. Note: This repository currently provides the KG20C dataset. KG20C-QA will be released later.
+KG20C provides reusable, extensible benchmarks for link prediction, and serves as a foundation for building derivative datasets for question answering and reasoning over scholarly data. For a complete description of the dataset construction, schema, and evaluation baselines, please refer to our papers. Note: This repository currently provides only the KG20C dataset. Other derivative datasets built upon KG20C for question answering and reasoning will be released in the future.
 
 <p align="center">
 <img alt="KG20C graph" src="./KG20C_graph.png" width=600px>
