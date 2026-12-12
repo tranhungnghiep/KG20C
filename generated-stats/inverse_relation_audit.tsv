@@ -1,0 +1,11 @@
+relation_a	relation_b	relation_a_edges	relation_b_edges	a_reverse_edges_in_b	b_reverse_edges_in_a	exact_inverse_pair
+author_in_affiliation	author_write_paper	7244	14096	0	0	0
+author_in_affiliation	paper_cite_paper	7244	8583	0	0	0
+author_in_affiliation	paper_in_domain	7244	20637	0	0	0
+author_in_affiliation	paper_in_venue	7244	5047	0	0	0
+author_write_paper	paper_cite_paper	14096	8583	0	0	0
+author_write_paper	paper_in_domain	14096	20637	0	0	0
+author_write_paper	paper_in_venue	14096	5047	0	0	0
+paper_cite_paper	paper_in_domain	8583	20637	0	0	0
+paper_cite_paper	paper_in_venue	8583	5047	0	0	0
+paper_in_domain	paper_in_venue	20637	5047	0	0	0

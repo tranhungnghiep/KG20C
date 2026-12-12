@@ -1,0 +1,6 @@
+relation	type_signature	train	valid	test	total	ratio_percent
+author_in_affiliation	Author, Affiliation	6302	462	480	7244	13.0
+author_write_paper	Author, Paper	12465	801	830	14096	25.3
+paper_cite_paper	Paper, Paper	7382	602	599	8583	15.4
+paper_in_domain	Paper, Domain	17776	1415	1446	20637	37.1
+paper_in_venue	Paper, Venue	4288	390	369	5047	9.1

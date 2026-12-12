@@ -1,0 +1,119 @@
+{
+  "entities": 16362,
+  "relations": 5,
+  "triples": 55607,
+  "entity_type_counts": [
+    {
+      "type": "paper",
+      "paper_label": "Paper",
+      "count": 5047
+    },
+    {
+      "type": "author",
+      "paper_label": "Author",
+      "count": 8680
+    },
+    {
+      "type": "affiliation",
+      "paper_label": "Affiliation",
+      "count": 692
+    },
+    {
+      "type": "conference",
+      "paper_label": "Venue",
+      "count": 20
+    },
+    {
+      "type": "domain",
+      "paper_label": "Domain",
+      "count": 1923
+    }
+  ],
+  "split_integrity": [
+    {
+      "split": "Train",
+      "triples": 48213,
+      "entities": 16362,
+      "relations": 5,
+      "duplicate_triples": 0,
+      "overlap_with_previous_splits": 0,
+      "new_entities_not_in_train": 0,
+      "new_relations_not_in_train": 0,
+      "unknown_entity_mentions": 0,
+      "unknown_relations": 0
+    },
+    {
+      "split": "Valid",
+      "triples": 3670,
+      "entities": 4451,
+      "relations": 5,
+      "duplicate_triples": 0,
+      "overlap_with_previous_splits": 0,
+      "new_entities_not_in_train": 0,
+      "new_relations_not_in_train": 0,
+      "unknown_entity_mentions": 0,
+      "unknown_relations": 0
+    },
+    {
+      "split": "Test",
+      "triples": 3724,
+      "entities": 4614,
+      "relations": 5,
+      "duplicate_triples": 0,
+      "overlap_with_previous_splits": 0,
+      "new_entities_not_in_train": 0,
+      "new_relations_not_in_train": 0,
+      "unknown_entity_mentions": 0,
+      "unknown_relations": 0
+    }
+  ],
+  "relation_distribution": [
+    {
+      "relation": "author_in_affiliation",
+      "type_signature": "Author, Affiliation",
+      "train": 6302,
+      "valid": 462,
+      "test": 480,
+      "total": 7244,
+      "ratio_percent": "13.0"
+    },
+    {
+      "relation": "author_write_paper",
+      "type_signature": "Author, Paper",
+      "train": 12465,
+      "valid": 801,
+      "test": 830,
+      "total": 14096,
+      "ratio_percent": "25.3"
+    },
+    {
+      "relation": "paper_cite_paper",
+      "type_signature": "Paper, Paper",
+      "train": 7382,
+      "valid": 602,
+      "test": 599,
+      "total": 8583,
+      "ratio_percent": "15.4"
+    },
+    {
+      "relation": "paper_in_domain",
+      "type_signature": "Paper, Domain",
+      "train": 17776,
+      "valid": 1415,
+      "test": 1446,
+      "total": 20637,
+      "ratio_percent": "37.1"
+    },
+    {
+      "relation": "paper_in_venue",
+      "type_signature": "Paper, Venue",
+      "train": 4288,
+      "valid": 390,
+      "test": 369,
+      "total": 5047,
+      "ratio_percent": "9.1"
+    }
+  ],
+  "exact_inverse_relation_pair_count": 0,
+  "maximum_cross_relation_reverse_overlap": 0
+}
