@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use KG20C in your research, please cite the dataset paper below."
+type: dataset
+title: "KG20C: A Curated Scholarly Knowledge Graph Benchmark for Link Prediction"
+authors:
+  - family-names: Tran
+    given-names: Hung-Nghiep
+  - family-names: Takasu
+    given-names: Atsuhiro
+repository-code: "https://github.com/tranhungnghiep/KG20C"
+url: "https://github.com/tranhungnghiep/KG20C"
+preferred-citation:
+  type: article
+  title: "KG20C: A Curated Scholarly Knowledge Graph Benchmark for Link Prediction"
+  authors:
+    - family-names: Tran
+      given-names: Hung-Nghiep
+    - family-names: Takasu
+      given-names: Atsuhiro
+  year: 2025
+  journal: arXiv
+  doi: "10.48550/arXiv.2512.21799"
+  url: "https://arxiv.org/abs/2512.21799"
